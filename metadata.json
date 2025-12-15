@@ -1,0 +1,5 @@
+{
+  "name": "Quick Sort",
+  "description": "An interactive, high-quality visualization comparing Quick Sort pivot strategies (First vs. Last element) with step-by-step animation.",
+  "requestFramePermissions": []
+}
